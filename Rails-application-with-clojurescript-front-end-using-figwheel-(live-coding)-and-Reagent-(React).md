@@ -1,5 +1,3 @@
-# Rails application with clojurescript front-end using figwheel (live coding) and Reagent (React)
-
 ### Prerequisites
 
 - Ruby on rails 4.2
